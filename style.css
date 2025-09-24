@@ -1,0 +1,9 @@
+img{
+  size: 40px;
+}
+.btn:hover{
+  background-color: gray;
+  border-radius: 10px;
+  border-right-color: darkgray;
+  background-color: darkgrey;
+}
